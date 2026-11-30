@@ -19,3 +19,6 @@ This organization contains all the important repositories required to build cust
 * [**IR Remote**](https://gitlab.com/crdroidandroid/vendor_oneplus_ir) (`vendor_oneplus_ir`)
 * [**OSS Dolby UI**](https://github.com/frost-testzone/vendor_oneplus_dolby) (`vendor_oneplus_dolby`)
 * [**LunarisDolby UI**](https://github.com/ziti-resources/hardware_dolby) (`hardware_dolby`)
+
+### Fixes
+* [**corrupted timelapse video fix**](https://github.com/ziti-resources/frameworks_av/commit/734b32fd9ea0e52ccc5240992160be4b77745ecf) (`frameworks/av`)
